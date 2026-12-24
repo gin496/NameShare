@@ -5,7 +5,7 @@
 <h1 align="center">NameShare</h1>
 
 <p align="center">
-  <strong>Tap-to-share contacts & social links for Android 10+ — no Quick Share, no internet, no app needed on the receiving phone.</strong>
+  <strong>Tap-to-share contacts & social links for Android 10+; no Quick Share, no internet, no app needed on the receiving phone.</strong>
 </p>
 
 <p align="center">
