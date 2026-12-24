@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white" alt="Android 10+" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL_v3-blue" alt="GNU AGPL v3 License" /></a>
   <img src="https://img.shields.io/badge/Version-3.0-informational" alt="Version 3.0" />
 </p>
 
@@ -81,6 +81,10 @@ Ideas, bug reports and pull requests are welcome. Start with [CONTRIBUTING.md](C
 
 ## License
 
-[MIT](LICENSE) © 2026 Ahmed Faiaz
+[GNU AGPL v3](LICENSE) © 2026 Ahmed Faiaz
+
+You can use, change and share NameShare, including commercially. If you distribute a version of it, or let people use a modified one over a network, you must offer those users its full source code under the same license.
+
+[NOTICE](NOTICE) adds a permission for the Google Play services library that NameShare uses. The v3.0 release was published under the MIT License.
 
 Made by **Ahmed Faiaz** · [GitHub](https://github.com/gin496) · [LinkedIn](https://www.linkedin.com/in/gin496/)

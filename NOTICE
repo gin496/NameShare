@@ -1,0 +1,28 @@
+NameShare
+Copyright (C) 2026 Ahmed Faiaz
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License, version 3, as published by
+the Free Software Foundation.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+You should have received a copy of the license with this program, in the file
+LICENSE. If not, see <https://www.gnu.org/licenses/>.
+
+Additional permission under GNU AGPL version 3 section 7
+
+If you modify this program, or any covered work, by linking or combining it
+with Google Play services client libraries (or a modified version of those
+libraries), containing parts covered by the terms of the Android Software
+Development Kit License or the Google APIs Terms of Service, the licensors of
+this program grant you additional permission to convey the resulting work.
+Corresponding Source for a non-source form of such a combination does not need
+to include the source code for those libraries.
+
+Earlier versions
+
+The v3.0 release, and the source up to and including commit 130bc6b, were
+published under the MIT License and remain available under it.

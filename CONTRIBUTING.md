@@ -62,4 +62,4 @@ Use made-up names, `example.com` addresses and placeholder phone numbers in code
 
 ## License
 
-By contributing, you agree that your work is released under the [MIT License](LICENSE).
+By contributing, you agree that your work is released under the [GNU AGPL v3](LICENSE), with the additional permission in [NOTICE](NOTICE).
