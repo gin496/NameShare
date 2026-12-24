@@ -10,7 +10,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.nameshareapp"
+        applicationId = "io.github.gin496.nameshare"
         minSdk = 29
         targetSdk = 37
         versionCode = 3
@@ -23,7 +23,6 @@ android {
         release {
             optimization {
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
     }

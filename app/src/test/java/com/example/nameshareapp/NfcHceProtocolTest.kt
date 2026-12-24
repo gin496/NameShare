@@ -594,7 +594,7 @@ class NfcHceProtocolTest {
             assertTrue(both[0].isFirst && !both[0].isLast)
             assertEquals(0x04, both[1].tnf)
             assertEquals("android.com:pkg", both[1].type)
-            assertEquals("com.example.nameshareapp", both[1].payload.toString(Charsets.UTF_8))
+            assertEquals("io.github.gin496.nameshare", both[1].payload.toString(Charsets.UTF_8))
             assertTrue(!both[1].isFirst && both[1].isLast)
         }
     }
