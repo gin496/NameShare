@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="NameShare App Logo">
+  <defs>
+    <linearGradient id="gradPrimary" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <linearGradient id="gradSecondary" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="gradRibbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="gradArc" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="gradBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+  </defs>
+  <!-- Adaptive Android Squircle Container -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#11131f" />
+  <g id="nameshare-mark">
+    <!-- Left Contact Card (Back pillar of the "N") -->
+    <rect x="116" y="168" width="112" height="224" rx="22" fill="url(#gradPrimary)" />
+
+    <!-- Right Contact Card (Front pillar of the "N", elevated slightly) -->
+    <rect x="256" y="132" width="112" height="224" rx="22" fill="url(#gradSecondary)" stroke="#11131f" stroke-width="10" paint-order="stroke" />
+
+    <!-- Subtle Contact Card avatar / metadata lines on front card -->
+    <circle cx="312" cy="196" r="16" fill="rgba(255,255,255,0.85)" opacity="0.28" />
+    <rect x="282" y="232" width="60" height="10" rx="5" fill="rgba(255,255,255,0.85)" opacity="0.28" />
+    <rect x="282" y="254" width="40" height="10" rx="5" fill="rgba(255,255,255,0.85)" opacity="0.20" />
+
+    <!-- Interlocking Diagonal Ribbon completing the geometric "N" -->
+    <path d="M 164 176 L 218 176 L 320 348 L 266 348 Z" fill="url(#gradRibbon)" stroke="#11131f" stroke-width="10" stroke-linejoin="round" paint-order="stroke" />
+
+    <!-- Minimal Contact Card corner notch on left card for balanced detail -->
+    <rect x="142" y="328" width="52" height="10" rx="5" fill="rgba(255,255,255,0.85)" opacity="0.28" />
+    <rect x="142" y="348" width="32" height="10" rx="5" fill="rgba(255,255,255,0.85)" opacity="0.20" />
+
+    <!-- Concentric NFC / Wi-Fi Signal Arcs radiating from top-right corner -->
+    <g fill="none" stroke="url(#gradArc)" stroke-width="18" stroke-linecap="round">
+      <path d="M 332 136 A 44 44 0 0 1 376 180" />
+      <path d="M 332 98 A 82 82 0 0 1 414 180" opacity="0.92" />
+    </g>
+    <!-- Signal Origin Dot -->
+    <circle cx="332" cy="180" r="10" fill="url(#gradArc)" />
+  </g>
+</svg>

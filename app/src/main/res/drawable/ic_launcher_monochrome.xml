@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Paths use docs/logo.svg coordinates; the mark fits the 66dp safe-zone circle. -->
+    <group
+        android:scaleX="0.1595"
+        android:scaleY="0.1595"
+        android:translateX="11.015"
+        android:translateY="15.640">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M138,168H149.955L228,299.607V370A22,22 0 0 1 206,392H138A22,22 0 0 1 116,370V190A22,22 0 0 1 138,168Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M278,132H308A6,6 0 0 1 314,138V180A18,18 0 0 0 332,198H362A6,6 0 0 1 368,204V334A22,22 0 0 1 346,356H334.045L256,224.395V154A22,22 0 0 1 278,132Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M164,176H218L320,348H266Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M322,180A10,10 0 1 1 342,180A10,10 0 1 1 322,180Z" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="18"
+            android:strokeLineCap="round"
+            android:pathData="M332,136A44,44 0 0 1 376,180" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="18"
+            android:strokeLineCap="round"
+            android:pathData="M332,98A82,82 0 0 1 414,180" />
+    </group>
+</vector>

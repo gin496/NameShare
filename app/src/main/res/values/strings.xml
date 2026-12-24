@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NameShareApp</string>
+    <string name="hce_service_description">NameShare NFC vCard HCE Service</string>
+    <string name="hce_aid_group_description">NFC Forum Type 4 Tag NDEF</string>
+</resources>

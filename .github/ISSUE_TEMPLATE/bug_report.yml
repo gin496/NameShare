@@ -1,0 +1,61 @@
+name: Bug report
+description: Something isn't working as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Please remove phone numbers, emails and other personal details before posting.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: sharing-device
+    attributes:
+      label: Sharing phone
+      placeholder: Google Pixel 9 Pro
+    validations:
+      required: true
+  - type: input
+    id: receiving-device
+    attributes:
+      label: Receiving phone
+      description: Include its OS version, and whether NameShare is installed on it.
+      placeholder: iPhone 15, iOS 18, no NameShare
+  - type: input
+    id: android-version
+    attributes:
+      label: Android version on the sharing phone
+      placeholder: Android 16
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: NameShare version
+      description: Shown in the app under About.
+      placeholder: "3.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: nfc-status
+    attributes:
+      label: NFC / HCE status
+      description: Open NFC Status in the app.
+      options:
+        - NFC on, Background Sharing on
+        - NFC on, Background Sharing off
+        - NFC off
+        - Phone has no NFC or HCE
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logcat snippet
+      description: "Reproduce the problem while running: adb logcat -s NFC_HCE NFC_NEARBY NFC_READER"
+      render: text
