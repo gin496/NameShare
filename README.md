@@ -17,18 +17,18 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/my-cards-dark.png" width="220" alt="My Cards in dark mode" />
-  <img src="docs/screenshots/tap-share.png" width="220" alt="Ready to Share sheet" />
-  <img src="docs/screenshots/create-card-dark.png" width="220" alt="New Card editor in dark mode" />
-  <img src="docs/screenshots/nfc-status-dark.png" width="220" alt="NFC Status in dark mode" />
+  <img src="docs/screenshots/my-cards-dark.png" width="200" alt="My Cards in dark mode" />
+  <img src="docs/screenshots/tap-share.png" width="200" alt="Ready to Share sheet" />
+  <img src="docs/screenshots/create-card-dark.png" width="200" alt="New Card editor in dark mode" />
+  <img src="docs/screenshots/nfc-status-dark.png" width="200" alt="NFC Status in dark mode" />
 </p>
 
 <details>
 <summary><strong>See it in light mode</strong></summary>
 <p align="center">
-  <img src="docs/screenshots/my-cards-light.png" width="220" alt="My Cards in light mode" />
-  <img src="docs/screenshots/create-card-light.png" width="220" alt="New Card editor in light mode" />
-  <img src="docs/screenshots/nfc-status-light.png" width="220" alt="NFC Status in light mode" />
+  <img src="docs/screenshots/my-cards-light.png" width="200" alt="My Cards in light mode" />
+  <img src="docs/screenshots/create-card-light.png" width="200" alt="New Card editor in light mode" />
+  <img src="docs/screenshots/nfc-status-light.png" width="200" alt="NFC Status in light mode" />
 </p>
 </details>
 
